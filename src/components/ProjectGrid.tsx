@@ -4,7 +4,7 @@ import { getAllCaseStudies } from '../utils/caseStudies'
 import { allProjects } from '../utils/projects'
 import ProjectPreview from './ProjectPreview'
 
-const featuredOrder = ['altrata-pathfinder', 'altrata-boolean-search', 'focused-learning', 'altrata-ai-search', 'document-management', 'omaia']
+const featuredOrder = ['altrata-boolean-search', 'altrata-pathfinder', 'document-management', 'focused-learning', 'altrata-ai-search', 'omaia']
 
 const comingSoonProject = {
   id: 'altrata-ai-search',
@@ -17,20 +17,37 @@ const comingSoonProject = {
   comingSoon: true,
 }
 
-const cardCopy: Record<string, { title: string; achievements: string[] }> = {
-  'altrata-pathfinder': {
-    title: 'Keeping relationship paths readable',
-    achievements: ['79% of respondents found actionable connections easy to identify', 'Up to 60% reported increase in client satisfaction', 'Contributed to a wider migration effort that achieved 89% customer retention'],
-  },
+const cardCopy: Record<string, { title: string; category?: string; context?: string; achievements: string[] }> = {
   'altrata-boolean-search': {
+    category: 'Enterprise Search',
     title: 'A scalable Boolean search framework',
+    context: 'Altrata · B2B SaaS',
     achievements: ['Reduced time to create an actionable prospect list by 65%', 'Reached 42% Boolean adoption among multi-filter search users within 45 days', '72% of Boolean queries led to a meaningful downstream action'],
   },
+  'altrata-pathfinder': {
+    category: 'Relationship Discovery',
+    title: 'Keeping relationship paths readable',
+    context: 'Altrata · Enterprise SaaS',
+    achievements: ['79% of respondents found actionable connections easy to identify', 'Up to 60% reported increase in client satisfaction', 'Contributed to a wider migration effort that achieved 89% customer retention'],
+  },
+  'document-management': {
+    category: 'Library Management',
+    title: 'Redesigning a B2B SaaS Library Management System',
+    context: 'B2B SaaS · 14 libraries',
+    achievements: ['~35% reduction in librarian task completion time', 'Used by 128 institutional libraries', 'Moved book entry from the desk to the shelf with mobile ISBN scanning'],
+  },
   'focused-learning': {
+    category: 'Digital Learning',
     title: 'A clearer, more focused learning hub',
+    context: 'B2C · EdTech',
     achievements: ['Reduced lesson completion time by 35%', 'Reached an 87% adoption rate within the first three months', 'Created one structured learning flow for 10,000+ students'],
   },
+  'altrata-ai-search': {
+    ...comingSoonProject,
+    category: 'AI-powered Search',
+  },
   omaia: {
+    category: 'Maternal Wellbeing App',
     title: 'Omaia: support for postpartum mothers',
     achievements: ['Led research through to MVP design', 'Designed for emotional support and engagement', 'Validated the approach through user testing'],
   },
@@ -64,9 +81,9 @@ export default function ProjectGrid({ limit }: { limit?: number }) {
   const renderCard = (project: GridProject, index: number) => {
     const content = <>
     <div className="project-card__body">
-      <p className="project-card__eyebrow">Case study <span>{String(index + 1).padStart(2, '0')}</span></p>
+      <p className="project-card__eyebrow">{cardCopy[project.id]?.category ? <><span>{String(index + 1).padStart(2, '0')} —</span>{cardCopy[project.id].category}</> : <>Case study <span>{String(index + 1).padStart(2, '0')}</span></>}</p>
       <div className="project-card__caption"><h3>{cardCopy[project.id]?.title ?? project.title}</h3></div>
-      <p className="project-card__label">{project.comingSoon ? 'What the case study will explore' : 'Key achievements'}</p>
+      <p className="project-card__label">{cardCopy[project.id]?.context ?? (project.comingSoon ? 'What the case study will explore' : 'Key achievements')}</p>
       <ul className="project-card__achievements">
         {(cardCopy[project.id]?.achievements ?? project.achievements.slice(0, 3)).map(achievement => <li key={achievement}>{achievement}</li>)}
       </ul>

@@ -364,9 +364,13 @@
 .ms-hero-framework__centre strong { color: var(--ms-accent); font-size: 26px; letter-spacing: -.04em; }
 .ms-hero-framework__focus { margin: 0; color: #373943; font-size: 12px; font-weight: 650; line-height: 1.5; text-align: center; }
 .ms-hero-framework__journey { margin: 8px 0 0; color: #747581; font-size: 11px; line-height: 1.5; text-align: center; }
-.ms-home-intro .ms-hero-stats { position: relative; z-index: 2; margin: 48px -26px -42px; padding: 22px 24px; border: 1px solid #e2e1e8; border-radius: 18px; background: rgba(255, 255, 255, .96); box-shadow: 0 18px 45px rgba(31, 27, 54, .11); }
-.ms-home-intro .ms-hero-stats dd { color: var(--ms-ink); }
-.ms-home-intro .ms-hero-stats dt { text-align: center; }
+.ms-home-intro .ms-hero-stats { position: relative; z-index: 2; margin: 48px -26px -42px; padding: 16px 24px; border: 1px solid #e2e1e8; border-radius: 18px; background: rgba(255, 255, 255, .96); box-shadow: 0 18px 45px rgba(31, 27, 54, .11); }
+.ms-home-intro .ms-hero-stats dd { order: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; color: var(--ms-ink); text-align: center; letter-spacing: normal; }
+.ms-home-intro .ms-hero-stats > div { gap: 6px; }
+.ms-home-intro .ms-hero-stats dt { font-size: .75rem; text-align: center; text-transform: uppercase; }
+.ms-hero-stat__value { font-size: clamp(1.75rem, 2.5vw, 2rem); line-height: 1.15; letter-spacing: -.04em; }
+.ms-hero-stats dd strong { font-size: .875rem; line-height: 1.5; font-weight: 600; }
+.ms-hero-stat__context { font-size: .875rem; line-height: 1.5; font-weight: 400; color: var(--ms-muted); }
 .ms-home-work { padding-top: 20px; }
 .ms-home-work__heading { align-items: flex-end; margin-bottom: 30px; }
 .ms-home-work__heading .ms-eyebrow { margin: 0 0 9px; color: var(--ms-accent); font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
@@ -389,7 +393,7 @@
   .ms-hero-framework { padding: 18px; }
   .ms-hero-framework__map { height: 230px; }
   .ms-home-intro .ms-hero-stats { grid-template-columns: 1fr; gap: 0; margin: 34px -12px -30px; padding: 8px 16px; }
-  .ms-home-intro .ms-hero-stats > div { min-height: 66px; flex-direction: row; justify-content: space-between; align-items: center; gap: 20px; text-align: left; }
+  .ms-home-intro .ms-hero-stats > div { flex-direction: column; align-items: center; gap: 6px; padding-block: 12px; text-align: center; }
   .ms-home-intro .ms-hero-stats > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--ms-line); }
   .ms-home-intro .ms-hero-stats dt { max-width: 30ch; }
   .ms-home-intro .ms-hero-stats dd { order: 2; flex: 0 0 auto; font-size: 28px; }

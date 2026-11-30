@@ -59,9 +59,9 @@ export default function Home() {
           </div>
         </div>
       <dl className="ms-hero-stats">
-        <div><dt>Customer retention across Altrata’s migration effort, supported by the Pathfinder redesign</dt><dd>89%</dd></div>
-        <div><dt>Boolean searches led to an export, save, list addition or share at Altrata</dt><dd>72%</dd></div>
-        <div><dt>Learning-hub adoption within three months</dt><dd>87%</dd></div>
+        <div><dt>Business impact</dt><dd><span className="ms-hero-stat__value">89%</span><strong>Customer retention</strong><span className="ms-hero-stat__context">Enterprise SaaS migration</span></dd></div>
+        <div><dt>User engagement</dt><dd><span className="ms-hero-stat__value">72%</span><strong>Search-to-action rate</strong><span className="ms-hero-stat__context">Advanced search</span></dd></div>
+        <div><dt>Product adoption</dt><dd><span className="ms-hero-stat__value">87%</span><strong>Learning hub adoption</strong><span className="ms-hero-stat__context">Within three months</span></dd></div>
       </dl>
       </div>
     </header>
