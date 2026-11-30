@@ -20,25 +20,25 @@ const comingSoonProject = {
 const cardCopy: Record<string, { title: string; category?: string; context?: string; achievements: string[] }> = {
   'altrata-boolean-search': {
     category: 'Enterprise Search',
-    title: 'A scalable Boolean search framework',
+    title: 'Making complex people-data searches faster and easier to build for Enterprise Users',
     context: 'Altrata · B2B SaaS',
     achievements: ['Reduced time to create an actionable prospect list by 65%', 'Reached 42% Boolean adoption among multi-filter search users within 45 days', '72% of Boolean queries led to a meaningful downstream action'],
   },
   'altrata-pathfinder': {
     category: 'Relationship Discovery',
-    title: 'Keeping relationship paths readable',
+    title: 'From Connection Overload to Actionable Insights',
     context: 'Altrata · Enterprise SaaS',
     achievements: ['79% of respondents found actionable connections easy to identify', 'Up to 60% reported increase in client satisfaction', 'Contributed to a wider migration effort that achieved 89% customer retention'],
   },
   'document-management': {
     category: 'Library Management',
-    title: 'Redesigning a B2B SaaS Library Management System',
+    title: 'Reducing everyday library tasks through mobile-first workflows',
     context: 'B2B SaaS · 14 libraries',
     achievements: ['~35% reduction in librarian task completion time', 'Used by 128 institutional libraries', 'Moved book entry from the desk to the shelf with mobile ISBN scanning'],
   },
   'focused-learning': {
     category: 'Digital Learning',
-    title: 'A clearer, more focused learning hub',
+    title: 'Simplifying the learning journey from discovery to completion',
     context: 'B2C · EdTech',
     achievements: ['Reduced lesson completion time by 35%', 'Reached an 87% adoption rate within the first three months', 'Created one structured learning flow for 10,000+ students'],
   },
