@@ -41,9 +41,9 @@ export async function getAllCaseStudies(): Promise<CaseStudy[]> {
       },
       {
         id: 'altrata-boolean-search',
-        title: 'Turning a parity request into a scalable Boolean search framework for an enterprise data platform',
+        title: 'Making Complex Enterprise Search 65% Faster',
         description: 'I was asked to add OR logic to one filter. After researching how customers actually built searches, I argued for a reusable logic model across the entire Advanced Search experience.',
-        category: 'Product Design Case Study',
+        category: 'Case study · Enterprise SaaS · Complex workflows',
         technologies: ['Product Strategy', 'Interaction Design', 'UX Research', 'Prototyping', 'Usability Testing', 'Enterprise SaaS'],
         achievements: [
           'Reframed a parity request into a platform-wide search capability',

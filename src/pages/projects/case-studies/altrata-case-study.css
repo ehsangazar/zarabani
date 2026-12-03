@@ -5,13 +5,16 @@
 .al-full [data-source-index] { white-space: pre-line; }
 .al-source-intro { padding-bottom: 48px; }
 .al-source-intro > .al-lead { max-width: none; }
-.al-source-chapter { padding: 80px 0; border-bottom: 1px solid var(--al-line); scroll-margin-top: 95px; }
+.al-source-chapter { padding: 56px 0; border-bottom: 1px solid var(--al-line); scroll-margin-top: 95px; }
+.case-study-page--altrata-boolean-search .al-source-chapter#reflection { border-bottom: 0; }
 .al-source-heading { position: relative; display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 38px; }
 .al-source-chapter-number { font-size: 13px; letter-spacing: .1em; color: #617a94; padding-top: 4px; }
 .al-source-heading h2 { font-size: clamp(29px, 3.8vw, 43px); font-weight: 650; letter-spacing: -.025em; margin: 0; max-width: none; }
 .al-source-heading .al-eyebrow { margin-bottom: 16px; }
 .al-source-body > p, .al-source-body > ul { max-width: var(--al-reading-width); margin-left: 0; }
 .al-source-body > p { margin-bottom: 24px; }
+.al-source-body > .al-measurement-edit-note { max-width: var(--al-reading-width); }
+.al-measurement-edit-note p { margin: 0 0 24px; }
 .al-full .al-source-subheading { font-size: 27px; margin: 54px 0 25px; max-width: none; letter-spacing: -.02em; }
 .al-source-body > .al-source-subheading { margin-left: 0; padding-top: 28px; border-top: 1px solid var(--al-line); }
 .al-full .al-source-statement { font-size: clamp(21px, 2.4vw, 28px); line-height: 1.5; border-left: 3px solid #4779a8; background: #eaf0f7; padding: 25px 30px; margin: 30px 0 34px 0; max-width: none; }
@@ -76,7 +79,7 @@
 .al-source-dark .al-number { color: #bddaf5; border-color: #88b9e6; }
 @media (max-width: 700px) {
   .al-source-heading { grid-template-columns: 1fr; gap: 12px; }
-  .al-source-chapter { padding-top: 52px; padding-bottom: 52px; }
+  .al-source-chapter { padding-top: 40px; padding-bottom: 40px; }
   .al-source-body > p, .al-source-body > ul, .al-source-body > .al-source-subheading,
   .al-full .al-source-statement, .al-source-verticals, .al-source-code, .al-source-measures, .al-source-image { margin-left: 0; }
   .al-source-context, .al-source-concepts, .al-source-workflow, .al-source-three, .al-source-verticals { grid-template-columns: 1fr; gap: 24px; }

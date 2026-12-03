@@ -22,7 +22,7 @@ export const caseStudySummaries: Record<string, CaseStudySummary> = {
     outcome: '79% of respondents found actionable connections easy to identify; up to 60% reported increase in client satisfaction. Contributed to a wider migration effort that achieved 89% customer retention.',
   },
   'altrata-boolean-search': {
-    title: 'Altrata: a scalable Boolean search framework',
+    title: 'Making complex searches feel simple',
     role: 'Product Designer, end-to-end design',
     company: 'Altrata, enterprise data intelligence (6.1M people, 3.1M organisations)',
     when: '2026',

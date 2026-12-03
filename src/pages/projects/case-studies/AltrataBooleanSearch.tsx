@@ -1,6 +1,7 @@
 import { Fragment } from 'react'
 import source from './altrata-content.json'
 import './altrata-case-study.css'
+import './pathfinder-opening.css'
 import AltrataEditorial from './AltrataEditorial'
 import AltrataFinalScreen from './AltrataFinalScreen'
 import { emphasizeAltrata } from './altrataEmphasis'
@@ -9,8 +10,6 @@ type Chapter = { start: number; end: number; id: string; title?: boolean }
 
 const chapters: Chapter[] = [
   { start: 25, end: 39, id: 'problem', title: true },
-  { start: 40, end: 52, id: 'discovery', title: true },
-  { start: 53, end: 67, id: 'workflow', title: true },
   { start: 68, end: 82, id: 'scope', title: true },
   { start: 83, end: 100, id: 'constraints', title: true },
   { start: 101, end: 142, id: 'concepts', title: true },
@@ -63,13 +62,16 @@ const imageSpaces: Record<number, { title: string; notes: string[] }> = {
 function ImageSpace({ after }: { after: number }) {
   if (after === 241) {
     return (
-      <figure className="al-figure al-source-image al-round-prototype">
-        <video controls playsInline preload="metadata" poster="/case-studies/altrata/round-two-concept-a-poster.jpg" aria-label="Concept A interactive prototype with an editable search summary">
-          <source src="/case-studies/altrata/round-two-concept-a-prototype.mp4" type="video/mp4" />
-          Your browser does not support embedded video.
-        </video>
-        <figcaption>Concept A · Editable search-summary prototype</figcaption>
-      </figure>
+      <details className="ae-segment-research ae-prototype-disclosure">
+        <summary><span className="ae-disclosure-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.8c0-.8.9-1.3 1.6-.9l9.1 6.1a1.2 1.2 0 0 1 0 2l-9.1 6.1c-.7.5-1.6 0-1.6-.9V5.8Z"/></svg></span><span>View the editable search-summary prototype<small className="ae-disclosure-subtitle">Interaction demonstration · 1 min 43 sec</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary>
+        <div className="ae-segment-research-content"><figure className="al-figure al-source-image al-round-prototype">
+          <video controls playsInline preload="metadata" poster="/case-studies/altrata/round-two-concept-a-poster.jpg" aria-label="Concept B interactive prototype with an editable search summary">
+            <source src="/case-studies/altrata/round-two-concept-a-prototype.mp4" type="video/mp4" />
+            Your browser does not support embedded video.
+          </video>
+          <figcaption>Concept B · Editable search-summary prototype</figcaption>
+        </figure></div>
+      </details>
     )
   }
   const space = imageSpaces[after]
@@ -164,44 +166,56 @@ function Blocks({ start, end, grouped = true }: { start: number; end: number; gr
 const AltrataBooleanSearch = () => (
   <article className="al-study al-full">
     <header className="al-source-intro">
-      <h2 className="al-eyebrow">Context</h2>
-      <p className="al-lead" data-source-index={2}>
-        {source[2].split(/(B2B data intelligence platform|6\.1 million people, 3\.1 million organisations|Advanced Search|actionable prospect lists)/g).map((part, index) =>
-          index % 2 === 1 ? <strong key={index}>{part}</strong> : part,
-        )}
-      </p>
-      <Blocks start={3} end={24} />
+      <p className="al-lead">Redesigned Advanced Search at Altrata, enabling enterprise users to build complex queries within a single workflow, reducing manual effort and creating a reusable search capability across the platform.</p>
+      <div className="al-source-context">
+        <div><h3 className="al-source-subheading">Company</h3><p>Altrata</p><h3 className="al-source-subheading">My role</h3><p>Product Designer · Design Lead for the initiative</p></div>
+        <div><h3 className="al-source-subheading">Industry</h3><p>B2B Data Intelligence</p><h3 className="al-source-subheading">Team</h3><p>Product, Engineering, Data and Commercial</p></div>
+      </div>
+      <section className="pathfinder-opening__impact" aria-labelledby="altrata-opening-impact-title">
+        <h2 id="altrata-opening-impact-title">Impact</h2>
+        <dl>
+          <div><dt><strong>Less time</strong><span className="pathfinder-opening__retention-note">To create an actionable prospect list</span></dt><dd>~65%</dd></div>
+          <div><dt><strong>Fewer search cycles</strong><span className="pathfinder-opening__retention-note">From fragmented to unified search</span></dt><dd>3×</dd></div>
+          <div><dt><strong>Feature adoption</strong><span className="pathfinder-opening__retention-note">Within the first 45 days</span></dt><dd>42%</dd></div>
+        </dl>
+      </section>
       <AltrataFinalScreen />
     </header>
-    <nav className="al-nav" aria-label="Case study sections">
-      {[
-        ['problem', 'The problem'], ['scope', 'Widening the scope'], ['concepts', 'Two concepts'],
-        ['round-1', 'Round 1'], ['round-2', 'Round 2'], ['round-3', 'Round 3'],
-        ['impact', 'Impact'], ['measurement', 'Post-launch'], ['reflection', 'Reflection'],
-      ].map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}
-    </nav>
+    <div className="ae-editorial al-product-context">
+      <details className="ae-segment-research">
+        <summary><span className="ae-disclosure-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M8 9h.01M12 9h.01M16 9h.01M8 12h.01M16 12h.01" /></svg></span><span>Product context and migration background</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary>
+        <div className="ae-segment-research-content">
+          <p>Altrata is a <strong>B2B data intelligence platform</strong> covering approximately <strong>6.1 million people and 3.1 million organisations.</strong> It supports wealth screening, fundraising, investment banking, executive search and relationship mapping.</p>
+          <p> The platform brought together three established products: <strong>RelSci, Wealth-X and BoardEx.</strong> <strong>Advanced Search</strong> capability is central to helping customers transform large datasets into <strong>actionable prospect lists</strong></p>
+        </div>
+      </details>
+    </div>
     {chapters.map((chapter, index) => (
       <section key={chapter.id} id={chapter.id} className="al-source-chapter">
         <div className="al-source-chapter-inner">
           <div className="al-source-heading">
             <span className="al-source-chapter-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-            {chapter.id === 'future-ai' ? (
+            {chapter.id === 'reflection' ? (
+              <div className="al-discovery-heading">
+                <p className="al-eyebrow">Reflection</p>
+                <h2 data-source-index={chapter.start}>{source[chapter.start]}</h2>
+              </div>
+            ) : chapter.id === 'future-ai' ? (
               <div className="al-discovery-heading">
                 <p className="al-eyebrow">Future direction</p>
-                <h2>AI-assisted search</h2>
-                <p className="al-chapter-subtitle">Use natural language to build a visible, editable query.</p>
+                <h2>Extending Advanced Search through AI</h2>
+                <p>Research revealed that users instinctively tried to express their search intent in natural language before navigating the filter architecture.</p>
+                <p>This surfaced an opportunity to bring AI into complex search workflows while <strong>preserving transparency, precision and user control.</strong></p>
               </div>
             ) : chapter.id === 'measurement' ? (
               <div className="al-discovery-heading">
                 <p className="al-eyebrow" data-source-index={chapter.start}>Post-launch</p>
-                <h2>Measuring whether it actually worked</h2>
-                <p className="al-chapter-subtitle" data-source-index={chapter.start + 1}>{source[chapter.start + 1]}</p>
+                <h2>Measuring adoption and meaningful usage</h2>
               </div>
             ) : chapter.id === 'round-3' ? (
               <div className="al-discovery-heading">
                 <p className="al-eyebrow" data-source-index={chapter.start}>Round 3</p>
                 <h2>Validating the direction with clients</h2>
-                <p className="al-chapter-subtitle" data-source-index={chapter.start + 1}>{source[chapter.start + 1]}</p>
               </div>
             ) : ['discovery', 'workflow'].includes(chapter.id) ? (
               <div className="al-discovery-heading">
