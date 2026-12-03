@@ -21,9 +21,11 @@
 
 .pathfinder-opening__details dt {
   margin-bottom: 10px;
-  color: var(--ms-muted, #62636b);
-  font-size: 0.875rem;
-  font-weight: 500;
+  color: var(--ms-accent, #5746ff);
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 
 .pathfinder-opening__details dd {

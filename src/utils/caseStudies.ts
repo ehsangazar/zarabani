@@ -28,9 +28,9 @@ export async function getAllCaseStudies(): Promise<CaseStudy[]> {
     const caseStudies: CaseStudy[] = [
       {
         id: 'altrata-pathfinder',
-        title: 'From tangled paths to meaningful connections',
+        title: 'From Connection Overload to Actionable Insights',
         description: "Redesigning Pathfinder's relationship-mapping experience",
-        category: 'Product Design Case Study',
+        category: 'Case study · Relationship discovery · Enterprise SaaS',
         technologies: ['Interaction Design', 'Visual Design', 'Prototyping', 'Usability Testing', 'Product Collaboration', 'Enterprise SaaS'],
         achievements: [
           'Reframed visual fatigue as loss of context during scrolling',

@@ -11,13 +11,12 @@ import PathfinderReflection from './PathfinderReflection'
 
 const details = [
   [
-    ['My role', 'Product Designer · Sole designer'],
-    ['Scope', 'Problem discovery, interaction design, vibe coding, usability testing and delivery'],
-    ['Collaboration', 'Product Management, Engineering and client-facing teams'],
+    ['Company', 'Altrata'],
+    ['My role', 'Product Designer · Design Lead for the initiative'],
   ],
   [
-    ['Company & industry', 'Altrata · Data & relationship intelligence'],
-    ['Platform', 'Enterprise SaaS · Web application'],
+    ['Industry', 'B2B Data Intelligence'],
+    ['Team', 'Product, Engineering, Data and Commercial'],
   ],
 ]
 
