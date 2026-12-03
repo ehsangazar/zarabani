@@ -20,7 +20,7 @@ const comingSoonProject = {
 const cardCopy: Record<string, { title: string; category?: string; context?: string; achievements: string[] }> = {
   'altrata-boolean-search': {
     category: 'Enterprise Search',
-    title: 'Making complex people-data searches faster and easier to build for Enterprise Users',
+    title: 'Making Complex Enterprise Search 65% Faster',
     context: 'Altrata · B2B SaaS',
     achievements: ['Reduced time to create an actionable prospect list by 65%', 'Reached 42% Boolean adoption among multi-filter search users within 45 days', '72% of Boolean queries led to a meaningful downstream action'],
   },
